@@ -28,7 +28,8 @@ def get(name, link, sha):
 
 
 def records():
-    return list(csv.DictReader(Path("data/manifest.csv").open(encoding="utf8")))
+    with Path("data/manifest.csv").open(encoding="utf8") as f:
+        return list(csv.DictReader(f))
 
 
 def labels(row):
