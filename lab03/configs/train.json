@@ -1,0 +1,5 @@
+{
+ "common":{"batch":8,"epochs":12,"seed":42,"deterministic":true,"device":"cpu","workers":0,"amp":false,"plots":false,"optimizer":"AdamW","lr0":0.001,"close_mosaic":3,"project":"runs/ppe","exist_ok":true,"verbose":false},
+ "E1":{"imgsz":320},
+ "E2":{"imgsz":416}
+}
